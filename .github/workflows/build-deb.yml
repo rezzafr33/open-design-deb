@@ -18,9 +18,9 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Upstream tag to package (patches verified against open-design-v0.27.2)"
+        description: "Upstream tag to package (patches verified against open-design-v0.27.4)"
         required: false
-        default: "open-design-v0.27.2"
+        default: "open-design-v0.27.4"
         type: string
       force:
         description: "Delete and recreate the release if it already exists (hash changes!)"
